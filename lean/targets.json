@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-191032-85EA-EqualLengthSubsetProductsAllowNearFullFiniteSets",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "837e9f8eddead82c97f1492bdbfdd127999c8c2e7b120040c23eec22d5849e5c",
+      "source": {
+        "revision": "bd4f92b5e22760976ac01620e88b0abc47337616",
+        "path": "README.md",
+        "sha256": "294e1de90f11a11358575b591a6033b448ac5aa343cfe6622cc8ba52a4d26be8",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Printed page 114, PDF page 26. Property P paragraph, from the subset-product definition to the finite-sequence question and the following report.",
+        "prior_credit": "Paul Erdős reports a negative answer by Imre Z. Ruzsa with an absolute proportional loss. Shisheng Li gives a later written disproof with a uniform absolute loss for all sufficiently large interval endpoints."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every real $\\varepsilon>0$ and all sufficiently large positive integers $n$, does there exist a finite sequence $1<a_1<\\cdots<a_k\\le n$ with property $P$ and $k>(1-\\varepsilon)n$?",
+          "title": "Near-full subsets of finite intervals with equal lengths for equal products",
+          "value": "Pins down the finite question with its strict size threshold and exact interval, so a formal disproof must handle the same distinct-factor condition."
+        },
+        "zh": {
+          "statement": "对每个实数 $\\varepsilon>0$ 和所有充分大的正整数 $n$，是否存在有限序列 $1<a_1<\\cdots<a_k\\le n$，使其具有性质 $P$ 且 $k>(1-\\varepsilon)n$？",
+          "title": "子集等积必等长的有限集合能否占据区间中接近全部的整数",
+          "value": "固定有限问的严格基数门槛和准确区间，使形式化否证对应同一无重复因子条件。"
+        }
+      }
+    }
+  }
 }
